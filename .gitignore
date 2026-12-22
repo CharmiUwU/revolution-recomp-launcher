@@ -1,0 +1,11 @@
+# This repository holds the download page, player guides and checksums only.
+# Keep player installations, original games, imported assets and captures out.
+*
+!/.gitignore
+!/README.md
+!/SHA256SUMS.txt
+!/docs/
+/docs/*
+!/docs/game-library.md
+!/docs/windows.md
+!/docs/converter-notices.md

@@ -1,0 +1,2 @@
+9e6cfcee6c3eb06d9a4faafbdf4423e87bdc4b4966e1cbb69d8fbde88bb62000  Revolution-Launcher-Apple-Silicon.zip
+72a568a57a33ada37183ccad8a2b7eb0ae1152c87b81397c7d5178477b4d0c97  Revolution-Launcher-Windows-x64.zip
