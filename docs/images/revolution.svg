@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="302" viewBox="0 0 1440 302" role="img" aria-labelledby="title">
+  <title id="title">Revolution Launcher</title>
+  <defs>
+    <clipPath id="frame"><rect width="1440" height="302" rx="24"/></clipPath>
+    <linearGradient id="sky" x2="1" y2="0.15">
+      <stop stop-color="#0d1c34"/><stop offset=".54" stop-color="#0a2251"/><stop offset="1" stop-color="#084cb5"/>
+    </linearGradient>
+    <radialGradient id="blue">
+      <stop stop-color="#28adff" stop-opacity=".9"/><stop offset=".5" stop-color="#0e7dff" stop-opacity=".75"/><stop offset="1" stop-color="#0456dd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade">
+      <stop stop-color="#0b1d39"/><stop offset=".585" stop-color="#0b1d39" stop-opacity=".98"/><stop offset=".77" stop-color="#071c41" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="#b4efff" stop-opacity=".36"/><stop offset="1" stop-color="#74caff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pitch" x2="0" y2="1">
+      <stop stop-color="#047ddd"/><stop offset="1" stop-color="#0a388d"/>
+    </linearGradient>
+    <pattern id="crowd" width="26" height="15" patternUnits="userSpaceOnUse">
+      <path d="M1 1h6m7 0h4M9 9h5m7 0h4" stroke="#aadfff" stroke-width="3" opacity=".65"/>
+      <path d="M2 9h3M21 1h3" stroke="#64a6ff" stroke-width="3"/>
+    </pattern>
+    <g id="lights" stroke-linecap="round">
+      <path d="M-86 0H86" stroke="#58cbff" opacity=".4" stroke-width="21"/>
+      <path d="M-86 0H86" stroke="#9fe8ff" stroke-width="11"/>
+      <path d="M-86 0H86" stroke="#fff" stroke-width="9" stroke-dasharray="3 13"/>
+    </g>
+    <g id="spark" fill="#fff"><path d="M0-24 2-2 36 0 2 2 0 24-2 2-36 0-2-2Z"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1440v302H0z"/>
+    <ellipse cx="1210" cy="182" rx="554" ry="313" fill="url(#blue)"/>
+    <path d="M661 6Q1106 234 1580-12V244H661Z" fill="#091d58"/>
+    <path d="M665 20Q1122 250 1576 7V213H665Z" fill="url(#crowd)" opacity=".85"/>
+    <g fill="none">
+      <path d="M667 65Q1144 271 1594 37" stroke="#102f77" stroke-width="26"/>
+      <path d="M667 65Q1144 271 1594 37" stroke="#46c2ff" stroke-width="7"/>
+      <path d="M667 65Q1144 271 1594 37" stroke="#e6f4ff" stroke-width="3" stroke-dasharray="46 6"/>
+      <path d="M640 -38Q1079 212 1520 -30" stroke="#1850b6" stroke-width="56"/>
+      <path d="M640 -38Q1079 212 1520 -30" stroke="#77d8ff" stroke-width="3"/>
+      <path d="M641 -55Q1080 182 1518 -47" stroke="#4c9fea" stroke-width="2"/>
+      <path d="M640 -80Q1080 155 1510 -72" stroke="#448ded" stroke-width="3"/>
+      <path d="M620 -3Q1061 253 1536 -3" stroke="#58ccff" stroke-width="4"/>
+    </g>
+    <path d="M654 134Q1180 273 1593 133V310H654Z" fill="#0a3482"/>
+    <path d="M654 135Q1180 274 1593 134" stroke="#ffce44" stroke-width="6" stroke-dasharray="93 5" fill="none"/>
+    <ellipse cx="1179" cy="322" rx="559" ry="103" fill="url(#pitch)" stroke="#338ddc" stroke-width="3"/>
+    <g fill="none" stroke="#8ed8fa" opacity=".65">
+      <ellipse cx="1182" cy="313" rx="345" ry="77" stroke-width="3"/>
+      <ellipse cx="1182" cy="313" rx="150" ry="45" stroke-width="4"/>
+      <ellipse cx="1182" cy="313" rx="52" ry="17" stroke-width="3"/>
+      <path d="M1182 220V268M895 247 1037 301M1469 247 1327 301" stroke-width="3"/>
+    </g>
+    <path fill="url(#light)" d="M820 62 990 94 1316 303H908Z"/>
+    <path fill="url(#light)" d="M1230 100 1402 70 1327 303H909Z"/>
+    <path fill="url(#light)" d="M1050 117 1167 116 1303 288H986Z" opacity=".62"/>
+    <use href="#lights" transform="translate(905 78) rotate(11)"/>
+    <use href="#lights" transform="translate(1107 117) scale(.7)"/>
+    <use href="#lights" transform="translate(1315 85) rotate(-10)"/>
+    <use href="#spark" x="968" y="91"/><use href="#spark" x="1356" y="77"/>
+    <rect width="1440" height="302" fill="url(#fade)"/>
+    <g transform="translate(157 151)" stroke-width="13" stroke-linecap="round" fill="none">
+      <path d="M-87-36a94 94 0 0 1 174 0" stroke="#ffcf45"/>
+      <path d="M-87 36a94 94 0 0 0 174 0M-96 0h24m144 0h24" stroke="#f4fbff"/>
+      <circle r="54" fill="#f4fbff" stroke="none"/>
+      <path d="M-10-21 20 0-10 21Z" fill="#103c8d" stroke="#103c8d" stroke-width="8" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(291 0) skewX(-9)" font-family="Arial, Helvetica, sans-serif" font-weight="900">
+      <text x="27" y="162" fill="#f7fbff" font-size="100" letter-spacing="-4">REVOLUTION</text>
+      <text x="39" y="228" fill="#ffcf45" font-size="50" letter-spacing="15">LAUNCHER</text>
+      <path d="M480 193h18l-13 35h-18zm30 0h18l-13 35h-18zm30 0h18l-13 35h-18z" fill="#ffcf45"/>
+    </g>
+  </g>
+</svg>

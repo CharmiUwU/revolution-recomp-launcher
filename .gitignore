@@ -1,5 +1,5 @@
 # This repository holds the download page, player guides and checksums only.
-# Keep player installations, original games, imported assets and captures out.
+# Keep player installations, original games, imported assets and gameplay captures out.
 *
 !/.gitignore
 !/README.md
@@ -9,3 +9,13 @@
 !/docs/game-library.md
 !/docs/windows.md
 !/docs/converter-notices.md
+
+# Reviewed launcher documentation only.
+!/docs/images/
+/docs/images/*
+!/docs/images/revolution.svg
+!/docs/images/mac-library.webp
+!/docs/images/windows-library.webp
+!/docs/images/mac-sources.webp
+!/docs/images/mac-settings.webp
+!/docs/images/mac-controls.webp

@@ -1,31 +1,95 @@
-# Revolution Launcher
+<h1 align="center"><img src="docs/images/revolution.svg" alt="Revolution Launcher" width="100%"></h1>
 
-Install Pokémon Battle Revolution from your own PAL Wii disc image on Mac or Windows. Play the campaign or use **Full Setup** to build the expanded library from your own game files.
+<p align="center">
+  <strong>Play Pokémon Battle Revolution on Mac or Windows using your own PAL Wii disc image.</strong><br>
+  Start with the original campaign or build two custom teams for Expanded Battles.
+</p>
 
-**Version 1.5.0 · Untested preview** &nbsp; [Release notes](https://github.com/CharmiUwU/revolution-recomp-launcher/releases/tag/v1.5.0) · [SHA-256 checksums](SHA256SUMS.txt)
+<p align="center">
+  <a href="https://github.com/CharmiUwU/revolution-recomp-launcher/releases/tag/v1.5.0"><strong>v1.5.0 preview</strong></a> ·
+  <a href="SHA256SUMS.txt">Checksums</a> ·
+  <a href="#choose-your-setup">Setup</a> ·
+  <a href="#your-first-expanded-battle">First battle</a>
+</p>
 
-| Download | Requirements | Setup guide |
+<table>
+  <tr>
+    <th width="50%"><a href="https://github.com/CharmiUwU/revolution-recomp-launcher/releases/download/v1.5.0/Revolution-Launcher-Apple-Silicon.zip">↓ Mac ZIP</a><br><sub>Apple silicon · 4.3 MiB</sub></th>
+    <th width="50%"><a href="https://github.com/CharmiUwU/revolution-recomp-launcher/releases/download/v1.5.0/Revolution-Launcher-Windows-x64.zip">↓ Windows ZIP</a><br><sub>x64 · 14.1 MiB</sub></th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a href="docs/images/mac-library.webp"><img src="docs/images/mac-library.webp" alt="Mac Game Library with Full Setup at the top right and Choose Disc in the base game row" width="100%"></a>
+      <a href="docs/game-library.md">Mac guide →</a>
+    </td>
+    <td align="center" valign="top">
+      <a href="docs/images/windows-library.webp"><img src="docs/images/windows-library.webp" alt="Windows launcher with Full setup at the top, the game list on the left and import options on the right" width="100%"></a>
+      <a href="docs/windows.md">Windows guide →</a>
+    </td>
+  </tr>
+</table>
+
+<sub>Open either screenshot for a closer look. The Windows interface was captured under Wine.</sub>
+
+**Download and extract the entire launcher ZIP.** GitHub’s automatic source archives contain documentation only.
+
+- **Mac** · On macOS 14 or later, extract to a writable APFS folder. Open `Set Up Tools.command`, then `Launch Revolution.command`. The app is ad hoc signed.
+- **Windows** · On Windows 10 or 11, extract to a local NTFS folder such as `C:\Games\Revolution`. Open `Revolution.exe` with `Runtime` and `Converters` alongside it. Requires SSE4.1 and OpenGL 4.1.
+
+> **Untested preview.** Installation, a complete library import and gameplay remain unverified for this release.
+
+## Choose your setup
+
+| What you want to play | What to choose | Files you supply |
 | --- | --- | --- |
-| [**Mac · Apple silicon**](https://github.com/CharmiUwU/revolution-recomp-launcher/releases/download/v1.5.0/Revolution-Launcher-Apple-Silicon.zip) | macOS 14 or newer, writable local APFS folder | [Mac installation](docs/game-library.md) |
-| [**Windows · x64**](https://github.com/CharmiUwU/revolution-recomp-launcher/releases/download/v1.5.0/Revolution-Launcher-Windows-x64.zip) | Windows 10 or 11, NTFS, SSE4.1 and OpenGL 4.1 | [Windows installation](docs/windows.md) |
+| Original campaign | **Choose Disc** on Mac or **Add files** on Windows | European or Australian Wii disc, `RPBP01` revision 0 |
+| Campaign with updated models for all 493 original species | **Campaign models** | Wii disc and [five model sources](docs/game-library.md#which-files-to-select) |
+| Custom teams, stadiums and moves | **Expanded Battles** | Wii disc and [nine additional games](docs/windows.md#original-inputs) |
+| Both modes with animated trainer cards | **Full Setup** | All ten games plus a [Masters EX model export with textures](docs/game-library.md#include-the-masters-ex-trainers) |
 
-Download the ZIP for your platform and extract the entire folder. The green **Code** button and GitHub’s automatic source archives contain only this download page, documentation and checksums.
+### Full Setup from one folder
 
-## First launch
+1. Put each game and trainer export in a dedicated parent folder. Keep the files inside each RomFS and model export together. See the [Mac folder example](docs/game-library.md#full-setup-from-one-folder) or [Windows folder example](docs/windows.md#full-setup-from-one-folder).
+2. Choose **Full Setup**, select the parent folder and review the available space. Allow **over 100 GiB** plus space for temporary copies. The first setup needs internet for tools and dependencies.
+3. Keep the originals connected. When the import finishes, open **View Results** to review your trainer count and opening teams.
 
-- **Mac** — Open `Set Up Tools.command`, then `Launch Revolution.command`. The launcher is ad hoc signed. Follow the [Mac guide](docs/game-library.md#first-launch) for the initial tool installation.
-- **Windows** — Extract to a short path such as `C:\Games\Revolution` and open `Revolution.exe`. Keep the Runtime and Converters folders alongside the executable.
+<details>
+<summary><strong>See all nine game sources and what each one adds</strong></summary>
 
-For **the campaign**, select the European or Australian Wii disc, game ID `RPBP01`, revision 0. The launcher builds the game locally.
+The Mac Library lists the supported versions and formats. Switch games need complete, readable RomFS data with the required updates and sound banks. For trainers, include the full model export. An IPA alone can contain just one actor.
 
-For **Full Setup**, put the disc, [nine additional games](docs/game-library.md#which-files-to-select) and [Masters EX trainer exports](docs/game-library.md#include-the-masters-ex-trainers) in one dedicated folder. Choose **Full Setup** and select that folder. See the [Mac folder example](docs/game-library.md#full-setup-from-one-folder) or the [Windows folder example](docs/windows.md#full-setup-from-one-folder). To import games from separate drives, add them individually and select **All content**.
+[![Full Mac source list showing the five Switch games, Ultra Sun, both GameCube discs, Black and the separate Masters EX trainer row](docs/images/mac-sources.webp)](docs/images/mac-sources.webp)
 
-Allow over 100 GiB of working space for a full import, plus room for temporary copies. First setup downloads tools and build dependencies. Keep the original files connected during import and play. If conversion stops after the sources are linked, use **All content → Resume Import**.
+</details>
 
-## What the downloads contain
+<details>
+<summary><strong>Using several drives or resuming an import?</strong></summary>
 
-The launchers include setup and conversion code, file identifiers and import instructions. Players supply the original games, readable updated RomFS data where required, and trainer models with their textures. An IPA by itself may contain only one trainer.
+Use **Add Games** on Mac or **Add files** and **Add folders** on Windows. Select **Check sources only** to review the links. Choose **All content → Start Import** for both game modes and any linked trainers. This route also works without Masters EX.
 
-This is an unofficial fan project. No game images, keys, prebuilt game, artwork from the games, audio recordings, models, animation files, trainer packs or saves are supplied. Keep your installed folder private. It contains your own paths, saves and imported game data.
+If conversion stops after linking, reconnect the drives and choose **All content → Resume Import**. The launcher reuses completed conversions. Running **Full Setup** again rebuilds the Wii game and replaces the source links.
 
-Both packages are untested previews. Installation, full conversion and gameplay have not been verified for this release. See [component notices](docs/converter-notices.md) for the tools used by the launcher.
+</details>
+
+## Your first expanded battle
+
+Expanded Battles uses a separate save. Ultra Sun supplies Mega Evolution and Z-Moves. Sword supplies Dynamax, Gigantamax and Galar stadiums. The launcher prepares each matchup from your original files, so a new team can take a few minutes to load.
+
+1. Open **Expanded Battles** and press <kbd>F6</kbd> to edit your Battle Passes.
+2. If you imported trainer cards, press <kbd>P</kbd> to choose a trainer. Use the arrow keys to choose a costume or switch sides, <kbd>Enter</kbd> to accept and <kbd>Space</kbd> to confirm your passes.
+3. Choose **Free Battle → Two-Player Battle** and select the prepared rental passes.
+
+### Display and controls on Mac
+
+| Graphics settings | Keyboard and controllers |
+| :--- | :--- |
+| [![Mac Settings showing resolution, widescreen, vertical sync, filtering and anti-aliasing](docs/images/mac-settings.webp)](docs/images/mac-settings.webp) | [![Mac Controls mapping Wii Remote inputs to the mouse, keyboard and controller, with game shortcuts](docs/images/mac-controls.webp)](docs/images/mac-controls.webp) |
+| Choose a graphics preset or set the resolution and filtering individually. Press <kbd>F1</kbd> for settings during play. | Aim with the mouse or right stick. Hold <kbd>Shift</kbd> for precision and press <kbd>F12</kbd> to capture a screenshot. |
+
+## Files and saves
+
+The ZIPs include launcher and conversion code, file identifiers and import instructions. You supply the games and trainer exports. **Keep your installed folder private.** It contains your local paths, saves and imported game data.
+
+[Mac recovery](docs/game-library.md#how-to-recover) · [Windows troubleshooting and saves](docs/windows.md#troubleshooting-and-saves) · [Component notices](docs/converter-notices.md)
+
+This is an unofficial fan project. No ROMs, keys, prebuilt game, game artwork, audio recordings, models, animations, trainer packs or saves are distributed.
