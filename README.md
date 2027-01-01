@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CharmiUwU/revolution-recomp-launcher/releases/tag/v1.5.0"><strong>v1.5.0 preview</strong></a> ·
+  <a href="https://github.com/CharmiUwU/revolution-recomp-launcher/releases/tag/v1.6.0"><strong>v1.6.0</strong></a> ·
   <a href="SHA256SUMS.txt">Checksums</a> ·
   <a href="#choose-your-setup">Setup</a> ·
   <a href="#your-first-expanded-battle">First battle</a>
@@ -14,8 +14,8 @@
 
 <table>
   <tr>
-    <th width="50%"><a href="https://github.com/CharmiUwU/revolution-recomp-launcher/releases/download/v1.5.0/Revolution-Launcher-Apple-Silicon.zip">↓ Mac ZIP</a><br><sub>Apple silicon · 4.3 MiB</sub></th>
-    <th width="50%"><a href="https://github.com/CharmiUwU/revolution-recomp-launcher/releases/download/v1.5.0/Revolution-Launcher-Windows-x64.zip">↓ Windows ZIP</a><br><sub>x64 · 14.1 MiB</sub></th>
+    <th width="50%"><a href="https://github.com/CharmiUwU/revolution-recomp-launcher/releases/download/v1.6.0/Revolution-Launcher-Apple-Silicon.zip">↓ Mac ZIP</a><br><sub>Apple silicon · 4.4 MiB</sub></th>
+    <th width="50%"><a href="https://github.com/CharmiUwU/revolution-recomp-launcher/releases/download/v1.6.0/Revolution-Launcher-Windows-x64.zip">↓ Windows ZIP</a><br><sub>x64 preview · 14.2 MiB</sub></th>
   </tr>
   <tr>
     <td align="center" valign="top">
@@ -36,7 +36,9 @@
 - **Mac** · On macOS 14 or later, extract to a writable APFS folder. Open `Set Up Tools.command`, then `Launch Revolution.command`. The app is ad hoc signed.
 - **Windows** · On Windows 10 or 11, extract to a local NTFS folder such as `C:\Games\Revolution`. Open `Revolution.exe` with `Runtime` and `Converters` alongside it. Requires SSE4.1 and OpenGL 4.1.
 
-> **Untested preview.** Installation, a complete library import and gameplay remain unverified for this release.
+> **Mac** · Version 1.6.0 was installed into an empty folder, imported the full library and played an Expanded double battle. Other Macs and a full campaign playthrough have not been tested.
+>
+> **Windows preview** · This version has not been run on a Windows PC. Please report what you find.
 
 ## Choose your setup
 

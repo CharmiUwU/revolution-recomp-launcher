@@ -1,8 +1,8 @@
-# Revolution Launcher 1.5.0 for Windows x64
+# Revolution Launcher 1.6.0 for Windows x64
 
-**Untested Windows preview.** This version has not been run on a Windows PC. The counts below describe the reference library. Your installation produces its own report.
+**Windows preview.** This version has not been run on a Windows PC. The counts below describe the reference library. Your installation produces its own report.
 
-Download **Revolution-Launcher-Windows-x64.zip** under **Assets** in the [GitHub release](https://github.com/CharmiUwU/revolution-recomp-launcher/releases/tag/v1.5.0). The automatic Source code archives omit the converters. Extract the whole launcher ZIP to a short, writable local NTFS path such as `C:\Games\Revolution`. Keep Runtime and Converters beside Revolution.exe. Start **Revolution.exe** as your normal user.
+Download **Revolution-Launcher-Windows-x64.zip** under **Assets** in the [GitHub release](https://github.com/CharmiUwU/revolution-recomp-launcher/releases/tag/v1.6.0). The automatic Source code archives omit the converters. Extract the whole launcher ZIP to a short, writable local NTFS path such as `C:\Games\Revolution`. Keep Runtime and Converters beside Revolution.exe. Start **Revolution.exe** as your normal user.
 
 Use Windows 10 or 11 x64 with SSE4.1 and a graphics driver supporting OpenGL 4.1. Allow over 100 GiB of free space on the launcher drive, plus room for temporary disc and RomFS copies. First setup needs internet for pinned tools, source code and the function map. The launcher includes Python and checks the SHA-256 hashes of tool downloads. The installer runs locally. It does not upload your game files.
 
