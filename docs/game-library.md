@@ -1,6 +1,6 @@
-# Revolution Launcher 1.6.0 for Apple silicon
+# Revolution Launcher 1.6.1 for Apple silicon
 
-Download **Revolution-Launcher-Apple-Silicon.zip** under **Assets** in the [GitHub release](https://github.com/CharmiUwU/revolution-recomp-launcher/releases/tag/v1.6.0). GitHub’s automatic source archives omit the converters. Supply your own original games and trainer exports.
+Download **Revolution-Launcher-Apple-Silicon.zip** under **Assets** in the [GitHub release](https://github.com/CharmiUwU/revolution-recomp-launcher/releases/tag/v1.6.1). GitHub’s automatic source archives omit the converters. Supply your own original games and trainer exports.
 
 ## First launch
 
